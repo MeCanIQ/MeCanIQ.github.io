@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /privacy.html
+Allow: /terms.html
+Allow: /support.html
+Allow: /delete-account.html
+Allow: /privacy-es.html
+Allow: /terms-es.html
+Allow: /support-es.html
+Allow: /delete-account-es.html
+Disallow: /
