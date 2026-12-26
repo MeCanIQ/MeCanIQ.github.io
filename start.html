@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MeCanIQ — Know what your car needs, and what it should cost</title>
+<meta name="description" content="Play around with MeCanIQ free in your browser, or get the app." />
+<meta name="theme-color" content="#0A1526" />
+<link rel="icon" href="assets/favicon.png" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body class="start-body">
+
+<!-- The one link a TikTok profile allows (owner, 2026-12-23): play around for free, download the app,
+     visit the website. Published beside the demo as mecaniq.github.io/start (build-demo.sh). A button
+     appears once its address is in LINKS (script.js), and so does the card for Android testers.
+     data-phone: hidden on the other kind of phone. -->
+<main class="start hero">
+  <div class="start-col">
+    <img class="hero-icon start-icon" src="assets/apple-touch-icon.png" width="72" height="72" alt="MeCanIQ app icon" />
+    <h1 class="start-title">Know what your car needs, and what it should cost.</h1>
+
+    <div class="start-row">
+      <a href="https://mecaniq.github.io/" class="btn btn-primary btn-lg">Play around for free</a>
+      <p class="start-note">Opens in your browser with everything unlocked. Nothing is charged, and nothing you enter is kept after you leave.</p>
+    </div>
+
+    <div class="start-row" data-phone="ios">
+      <a class="btn btn-primary btn-lg" data-link="ios" hidden>Download the app</a>
+      <p class="start-note" data-link-note="ios" hidden>On the App Store. Free to start.</p>
+      <p class="start-soon" data-soon="ios">The iPhone app is coming soon to the App Store.</p>
+    </div>
+
+    <div class="start-row" data-phone="android" data-needs="android" hidden>
+      <a class="btn btn-primary btn-lg" data-link="android" hidden>Get it on Google Play</a>
+      <p class="start-note" data-link-note="android" hidden>Free to start.</p>
+    </div>
+
+    <div class="start-row" data-needs="website" hidden>
+      <a class="btn btn-ghost btn-lg" data-link="website" hidden>Visit the website</a>
+    </div>
+
+    <div data-phone="android">
+    <div class="testers" id="testers" data-needs="testers" hidden>
+      <h2 class="testers-title">Have an Android phone?</h2>
+      <p class="testers-lead">Help test MeCanIQ for 14 days before it reaches Google Play, tell us what you think, and get your first year free. Spots are limited.</p>
+      <a class="btn btn-ghost testers-join" data-link="testers" target="_blank" rel="noopener" hidden>Join the test group</a>
+      <p class="testers-fine">It's a free Google Group. Ask to join with the Google account on your phone. We see that address and use it only for the test. <a href="privacy.html">Privacy</a></p>
+    </div>
+    </div>
+
+    <p class="start-foot"><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
